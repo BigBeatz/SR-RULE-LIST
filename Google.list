@@ -167,8 +167,13 @@ USER-AGENT,YouTubeMusic*
 USER-AGENT,com.google.ios.youtubemusic*
 
 # X
-
+DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,chat-ws.x.com
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,video-s.twimg.com
 DOMAIN-KEYWORD,twitter
 IP-ASN,63179,no-resolve
 IP-ASN,54888,no-resolve
