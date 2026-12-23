@@ -1,59 +1,59 @@
 # Apple Direct
-DOMAIN-SUFFIX,digicert.cn,DIRECT
-DOMAIN,www-cdn.icloud.com.akadns.net,DIRECT
-DOMAIN-SUFFIX,aaplimg.com,DIRECT
-DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
-DOMAIN-SUFFIX,apple.co,DIRECT
-DOMAIN-SUFFIX,apple.cn,DIRECT
-DOMAIN-SUFFIX,apple.com,DIRECT
-DOMAIN-SUFFIX,apple.news,DIRECT
-DOMAIN-SUFFIX,apple.com.cn,DIRECT
-DOMAIN-SUFFIX,appstore.com,DIRECT
-DOMAIN-SUFFIX,cdn-apple.com,DIRECT
-DOMAIN-SUFFIX,icloud-content.com,DIRECT
-DOMAIN-SUFFIX,icloud.com,DIRECT
-DOMAIN-SUFFIX,icloud.com.cn,DIRECT
-DOMAIN-SUFFIX,me.com,DIRECT
-DOMAIN-SUFFIX,mzstatic.com,DIRECT
-IP-ASN,714,DIRECT
+DOMAIN-SUFFIX,digicert.cn
+DOMAIN,www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple.cn
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mzstatic.com
+IP-ASN,714
 #Apple Inc.United States
-IP-ASN,63707,DIRECT
+IP-ASN,63707
 #Apple Computer Trading (Shanghai) Co. Ltd.China
-IP-ASN,6185,DIRECT
+IP-ASN,6185
 #Apple Inc.United States
-IP-ASN,47995,DIRECT
+IP-ASN,47995
 #Apple Technologies LLCRussian Federation
-IP-ASN,402403,DIRECT
+IP-ASN,402403
 #APPLE EXPRESS COURIER LTD.Canada
-IP-ASN,400506,DIRECT
+IP-ASN,400506
 #Black AppleUnited States
-IP-ASN,396959,DIRECT
+IP-ASN,396959
 #Apple Bank for SavingsUnited States
-IP-ASN,396918,DIRECT
+IP-ASN,396918
 #Apple Bank for SavingsUnited States
-IP-ASN,35026,DIRECT
+IP-ASN,35026
 #Gelicon-Apple Limited liability companyRussian Federation
-IP-ASN,31128,DIRECT
+IP-ASN,31128
 #Apple Distribution International Ltd.Ireland
-IP-ASN,2709,DIRECT
+IP-ASN,2709
 #Apple Inc.United States
-IP-ASN,198675,DIRECT
+IP-ASN,198675
 #Gelicon-Apple Limited liability companyRussian Federation
-IP-ASN,15333,DIRECT
+IP-ASN,15333
 #Apple Network, LLCUnited States
-IP-ASN,150711,DIRECT
+IP-ASN,150711
 #Apple Communication Ltd.Bangladesh
-IP-ASN,139901,DIRECT
+IP-ASN,139901
 #Apple Communication Ltd.Bangladesh
-IP-ASN,138575,DIRECT
+IP-ASN,138575
 #APPLE NETBangladesh
-IP-ASN,136716,DIRECT
+IP-ASN,136716
 #APPLE BROADBAND SERVICES PVT. LTDIndia
-IP-ASN,136581,DIRECT
+IP-ASN,136581
 #Apple Wealth SecuritiesThailand
-IP-ASN,11046,DIRECT
+IP-ASN,11046
 #Little Apple TechnologiesUnited States
-IP-ASN,1042,DIRECT
+IP-ASN,1042
 #Apple Inc.United States
-IP-ASN,1036,DIRECT
+IP-ASN,1036
 #Apple Inc.
