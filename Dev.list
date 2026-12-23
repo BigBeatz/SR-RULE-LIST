@@ -1,1 +1,13 @@
-
+# 网络服务
+DOMAIN-SUFFIX,racknerd.com,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,cloudflareinsights.com,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,pages.dev,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,adguard-dns.io,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,nextdns.io,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,cloudfront.net,PROXY
+DOMAIN-SUFFIX,cloudflare.com,PROXY
+DOMAIN-SUFFIX,cstonecloud.com
+DOMAIN—KEYWORD,akilecloud
+DST-PORT,20744
+DST-PORT,32257
+DST-PORT,22
