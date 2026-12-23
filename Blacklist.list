@@ -1,1 +1,36 @@
+# GFWList
 
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,api.ipify.org
+DOMAIN-SUFFIX,nyc.mn
+DOMAIN-SUFFIX,findping.com
+DOMAIN-SUFFIX,who.1ms.dog
+DOMAIN-SUFFIX,xiaozhukankan.com
+DOMAIN-SUFFIX,freesocks.org
+DOMAIN-SUFFIX,foxnews.com
+DOMAIN-WILDCARD,*.best
+DOMAIN-WILDCARD,*.xyz
+DOMAIN-KEYWORD,aka
+DOMAIN-SUFFIX,kenengba.com
+DOMAIN-SUFFIX,akamai.net
+DOMAIN-SUFFIX,akamaihd.net
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,111666.best
+DOMAIN-SUFFIX,imgur.com
+DOMAIN-SUFFIX,modmyi.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,nytimes.com
+DOMAIN-SUFFIX,nyt.com
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,nodeseek.org
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,name.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,wikipedia.com
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,wikimedia.org
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,v2ex.com,PROXY
+DOMAIN-SUFFIX,v2core.com,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,manager.route64.org,PROXY,pre-matching,extended-matching
+DOMAIN-SUFFIX,v2ex.com
