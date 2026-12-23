@@ -167,6 +167,8 @@ USER-AGENT,YouTubeMusic*
 USER-AGENT,com.google.ios.youtubemusic*
 
 # X
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,api.x.com
 DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,grok.com
