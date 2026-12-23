@@ -1,1 +1,96 @@
+# 苹果通知
+DOMAIN-SUFFIX,safebrowsing.apple,PROXY
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,push.apple.com,PROXY
+DOMAIN-SUFFIX,akadns.net,PROXY
+DOMAIN-KEYWORD,apple.com.edgekey.net,PROXY
+# Apple Intelligence, Siri
+# https://support.apple.com/en-us/101555
+DOMAIN-SUFFIX,apple-relay.akamaized.net,PROXY
+DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
+
+# Apple Intelligence, Siri
+# https://support.apple.com/en-us/101555
+DOMAIN-SUFFIX,apple-relay.akamaized.net,PROXY
+DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,PROXY
+DOMAIN-SUFFIX,ls.apple.com,PROXY
+DOMAIN-SUFFIX,ess.apple.com,PROXY
+DOMAIN-SUFFIX,digicert.com,PROXY
+DOMAIN-SUFFIX,ocsp2.apple.com,PROXY
+# Apple Proxy
+USER-AGENT,AppleNews*,PROXY
+USER-AGENT,AppleTV*,PROXY
+USER-AGENT,com.apple.news*,PROXY
+USER-AGENT,com.apple.trustd*,DIRECT
+USER-AGENT,com.apple.tv*,PROXY
+USER-AGENT,AppleTV*,PROXY
+USER-AGENT,com.apple.tv*,PROXY
+USER-AGENT,Music*,DIRECT
+DOMAIN-KEYWORD,testflight,DIRECT
+DOMAIN-KEYWORD,icloud.com.akadns.net,PROXY
+
+# Apple Direct
+DOMAIN-SUFFIX,digicert.cn,DIRECT
+DOMAIN,www-cdn.icloud.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+DOMAIN-SUFFIX,apple.co,DIRECT
+DOMAIN-SUFFIX,apple.cn,DIRECT
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.news,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,appstore.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,me.com,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+IP-ASN,714,DIRECT
+#Apple Inc.United States
+IP-ASN,63707,DIRECT
+#Apple Computer Trading (Shanghai) Co. Ltd.China
+IP-ASN,6185,DIRECT
+#Apple Inc.United States
+IP-ASN,47995,DIRECT
+#Apple Technologies LLCRussian Federation
+IP-ASN,402403,DIRECT
+#APPLE EXPRESS COURIER LTD.Canada
+IP-ASN,400506,DIRECT
+#Black AppleUnited States
+IP-ASN,396959,DIRECT
+#Apple Bank for SavingsUnited States
+IP-ASN,396918,DIRECT
+#Apple Bank for SavingsUnited States
+IP-ASN,35026,DIRECT
+#Gelicon-Apple Limited liability companyRussian Federation
+IP-ASN,31128,DIRECT
+#Apple Distribution International Ltd.Ireland
+IP-ASN,2709,DIRECT
+#Apple Inc.United States
+IP-ASN,198675,DIRECT
+#Gelicon-Apple Limited liability companyRussian Federation
+IP-ASN,15333,DIRECT
+#Apple Network, LLCUnited States
+IP-ASN,150711,DIRECT
+#Apple Communication Ltd.Bangladesh
+IP-ASN,139901,DIRECT
+#Apple Communication Ltd.Bangladesh
+IP-ASN,138575,DIRECT
+#APPLE NETBangladesh
+IP-ASN,136716,DIRECT
+#APPLE BROADBAND SERVICES PVT. LTDIndia
+IP-ASN,136581,DIRECT
+#Apple Wealth SecuritiesThailand
+IP-ASN,11046,DIRECT
+#Little Apple TechnologiesUnited States
+IP-ASN,1042,DIRECT
+#Apple Inc.United States
+IP-ASN,1036,DIRECT
+#Apple Inc.
 
