@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,manager.route64.org,PROXY,pre-matching,extended-matching
 DOMAIN-SUFFIX,v2ex.com
 DOMAIN-KEYWORD,missav
 # 网页在线流媒体
+DOMAIN-SUFFIX,1080pzy.co,pre-matching,extended-matching
 DOMAIN-SUFFIX,g.xlzyd.com,pre-matching,extended-matching
 DOMAIN-SUFFIX,c.baisiweiting.com,pre-matching,extended-matching
 DOMAIN-SUFFIX,hd.ijycnd.com,pre-matching,extended-matching
