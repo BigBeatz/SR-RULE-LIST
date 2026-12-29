@@ -1,4 +1,6 @@
 # 网络服务
+DOMAIN-SUFFIX,bufanche.com
+DOMAIN-SUFFIX,proxy.enzonic.com
 DOMAIN-SUFFIX,akile.ai
 DOMAIN-SUFFIX,sub-yes.small1999.sbs
 DOMAIN-SUFFIX,racknerd.com,pre-matching,extended-matching
