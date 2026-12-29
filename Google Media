@@ -1,0 +1,34 @@
+# YouTube
+
+DOMAIN-KEYWORD,youtube
+USER-AGENT,*YouTubeMusic*
+USER-AGENT,*com.google.ios.youtubemusic*
+USER-AGENT,*youtube*
+USER-AGENT,YouTube*
+USER-AGENT,YouTubeMusic*
+USER-AGENT,com.google.ios.youtube*
+USER-AGENT,com.google.ios.youtubemusic*
+IP-ASN,11344,no-resolve
+IP-ASN,1026,no-resolve
+
+# YouTube Music
+DOMAIN,music.youtube.com
+USER-AGENT,*YouTubeMusic*
+USER-AGENT,*com.google.ios.youtubemusic*
+USER-AGENT,YouTubeMusic*
+USER-AGENT,com.google.ios.youtubemusic*
+
+# X
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,api.x.com
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,chat-ws.x.com
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,video-s.twimg.com
+DOMAIN-KEYWORD,twitter
+IP-ASN,63179,no-resolve
+IP-ASN,54888,no-resolve
+IP-ASN,35995,no-resolve
