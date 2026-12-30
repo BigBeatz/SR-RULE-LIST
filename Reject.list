@@ -320,10 +320,7 @@ DOMAIN,stun4.l.google.com
 # 摇一摇广告
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,umengcloud.com
-DOMAIN-WILDCARD,*.pinduoduo.com
-DOMAIN-SUFFIX,umeng.com,
-DOMAIN-WILDCARD,*.qq.com
-DOMAIN-SUFFIX,mi.gdt.qq.com
+DOMAIN-SUFFIX,umeng.com
 DOMAIN-KEYWORD,p66-ad.adkwai
 DOMAIN-KEYWORD,v2mi.gdt
 DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao
