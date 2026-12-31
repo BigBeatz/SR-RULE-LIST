@@ -46,7 +46,6 @@ DOMAIN-WILDCARD,play.modujx*.com,pre-matching,extended-matching
 DOMAIN-WILDCARD,vodcnd*.myqqdd.com,pre-matching,extended-matching
 DOMAIN-WILDCARD,ukzyll.ukubf*.com,pre-matching,extended-matching
 DOMAIN-WILDCARD,svip.high*-playback.com,pre-matching,extended-matching
-DOMAIN-WILDCARD,v*.*.com,pre-matching,extended-matching
 DST-PORT,65,direct
 DOMAIN-SUFFIX,hn.bfvvs.com,pre-matching,extended-matching
 DOMAIN-SUFFIX,b3.bdzybf22.com,pre-matching,extended-matching
