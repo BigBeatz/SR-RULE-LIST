@@ -182,6 +182,8 @@ DST-PORT,6996
 DST-PORT,6997
 DST-PORT,6998
 DST-PORT,6999
+DST-PORT,24863
+DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net
 
 # ---- IRC / 僵尸网络通信端口 ----
 DST-PORT,6660
