@@ -80,3 +80,9 @@ IP-ASN,131659
 
 # weibo
 DOMAIN-KEYWORD,weibo
+
+# China Internet Network Information Center
+IP-ASN,151243
+
+# pinduoduo
+
