@@ -199,13 +199,7 @@ DST-PORT,6669
 DST-PORT,6699
 DST-PORT,9090
 IP-ASN,63199
-DOMAIN-SUFFIX,audid-api.taobao.com
-DOMAIN-SUFFIX,api-mayi.django.t.taobao.com
 IP-ASN,136188
-DOMAIN-SUFFIX,ynuf.aliapp.org
-DOMAIN-SUFFIX,mdap.alipay.com
-DOMAIN-SUFFIX,mum.alibabachengdun.com
-DOMAIN-SUFFIX,bvmlt.top
 IP-CIDR,171.105.200.0/32
 IP-CIDR,113.206.0.0/24
 IP-CIDR,220.202.0.0/24
